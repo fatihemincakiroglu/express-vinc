@@ -8,6 +8,15 @@ export default function LayoutShell({ lang, children }) {
   return (
     <html lang={lang}>
       <head>
+        {/* Google Tag Manager */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N48BNCKN"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
         <meta name="google-site-verification" content="csWJCNwtY2EF4ngXSRtivTbM1_i6L7ku2EcPQDvxOb4" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
